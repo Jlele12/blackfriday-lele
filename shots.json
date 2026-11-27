@@ -1,0 +1,6 @@
+[
+  { "file": "1-board.jpg", "path": "#/", "viewport": { "width": 1280, "height": 900 } },
+  { "file": "2-filters.jpg", "path": "#/?category=TV&sort=discount", "viewport": { "width": 1280, "height": 900 } },
+  { "file": "3-deal.jpg", "path": "#/deal/tcl-65-qm8l", "viewport": { "width": 1280, "height": 900 } },
+  { "file": "4-phone.jpg", "path": "#/", "viewport": { "width": 390, "height": 844 }, "scroll": 900 }
+]
