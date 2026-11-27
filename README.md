@@ -39,7 +39,7 @@ the dossier). Outside the grader, `MAKEFUN_OUTPUT_DIR=out node main.ts` writes t
 - `app/filters.js` — facets, filtering, sorting, stats
 - `app/views.js` — list and detail rendering
 - `app/format.js` — money, percent, verdicts, deal score
-- `screenshots/` — four real Playwright renders of the site (board, TV-filter view, deal detail, phone)
+- `screenshots/` — four real Playwright renders of the site (board, TV-filter view, deal detail, phone), as `shots.json` describes
 - `vendor/makefun-frontend.ts` — make.fun's dossier library, unchanged
 
 ## License
